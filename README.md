@@ -1,7 +1,7 @@
 # Dark Impulse Dots 🎮✨
 
 > Dotfiles para Hyprland con estética **Material 3 + Glassmorphism**, optimizados para gaming en Linux.  
-> Inspirados en [dark-impulse](https://github.com/dark-impulse/dots-hyprland) y [dark-impulse](https://github.com/dark-impulse-dots).
+> Inspirados en [end_4](https://github.com/end-4/dots-hyprland) y [Caelestia](https://github.com/caelestia-dots).
 
 ---
 
