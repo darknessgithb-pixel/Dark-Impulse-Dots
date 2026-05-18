@@ -1,0 +1,36 @@
+# Dark Impulse Dots — .gitignore
+
+# Backups y temporales
+*.bak
+*.tmp
+*.swp
+*~
+.DS_Store
+
+# Wallpapers personales (solo se sube el default)
+hypr/wallpapers/*.jpg
+hypr/wallpapers/*.png
+hypr/wallpapers/*.jpeg
+hypr/wallpapers/*.webp
+!hypr/wallpapers/default.jpg
+
+# Configs personales que el usuario genera (no sobreescribir en PRs)
+# hypr/custom/monitors.conf  <- Este SÍ se sube como plantilla
+
+# Archivos de sistema generados
+.cache/
+__pycache__/
+*.pyc
+*.pyo
+
+# Editor
+.vscode/
+.idea/
+*.code-workspace
+
+# Logs
+*.log
+
+# Archives generados
+*.tar.gz
+*.zip

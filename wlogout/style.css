@@ -1,0 +1,45 @@
+/* wlogout — Dark Impulse style */
+
+* {
+  background: none;
+  font-family: "Inter", sans-serif;
+}
+
+window {
+  background: rgba(17, 17, 27, 0.88);
+}
+
+button {
+  color: #cdd6f4;
+  background: rgba(49, 50, 68, 0.6);
+  border: 1px solid rgba(137, 180, 250, 0.12);
+  border-radius: 16px;
+  margin: 12px;
+  padding: 16px;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.25s cubic-bezier(0.05, 0.7, 0.1, 1.0);
+  background-repeat: no-repeat;
+  background-position: center 28%;
+  background-size: 40px;
+}
+
+button:hover {
+  background-color: rgba(137, 180, 250, 0.18);
+  border-color: rgba(137, 180, 250, 0.4);
+  color: #cdd6f4;
+  box-shadow: 0 0 24px rgba(137, 180, 250, 0.12);
+}
+
+button:focus {
+  background-color: rgba(203, 166, 247, 0.18);
+  border-color: rgba(203, 166, 247, 0.5);
+  outline: none;
+}
+
+#lock     { background-image: url("~/.config/wlogout/icons/lock.png"); }
+#logout   { background-image: url("~/.config/wlogout/icons/logout.png"); }
+#suspend  { background-image: url("~/.config/wlogout/icons/suspend.png"); }
+#hibernate{ background-image: url("~/.config/wlogout/icons/hibernate.png"); }
+#shutdown { background-image: url("~/.config/wlogout/icons/shutdown.png"); }
+#reboot   { background-image: url("~/.config/wlogout/icons/reboot.png"); }

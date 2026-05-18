@@ -1,0 +1,40 @@
+GNU GENERAL PUBLIC LICENSE
+Version 3, 29 June 2007
+
+Copyright (C) 2026 darknessgithb-pixel
+https://github.com/darknessgithb-pixel/Dark-Impulse-Dots
+
+Everyone is permitted to copy and distribute verbatim copies
+of this license document, but changing it is not allowed.
+
+                            PREAMBLE
+
+The GNU General Public License is a free, copyleft license for
+software and other kinds of works.
+
+When we speak of free software, we are talking about freedom, not
+price. Our General Public Licenses are designed to make sure that you
+have the freedom to share and change all versions of a program--to
+make sure it remains free software for all its users.
+
+To protect your rights, we need to prevent others from denying you
+these rights or asking you to surrender the rights. Therefore, you
+have certain responsibilities if you distribute copies of the
+software, or if you modify it: responsibilities to respect the
+freedom of others.
+
+For the complete license text, see:
+https://www.gnu.org/licenses/gpl-3.0.en.html
+
+ADDITIONAL NOTES:
+
+This project includes a beat detector component originally inspired
+by open source audio analysis projects under GPL-3.0.
+
+External dependencies used by this project maintain their own licenses:
+- Quickshell: LGPL-3.0 (https://github.com/outfoxxed/quickshell)
+- swww: MIT (https://github.com/LGFae/swww)
+- Hyprland: BSD-3-Clause (https://github.com/hyprwm/Hyprland)
+- matugen: GPL-3.0 (https://github.com/InioX/matugen)
+- cava: MIT (https://github.com/karlstav/cava)
+- Catppuccin color palette: MIT (https://github.com/catppuccin/catppuccin)

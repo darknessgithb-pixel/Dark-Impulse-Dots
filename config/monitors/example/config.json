@@ -1,0 +1,14 @@
+{
+  "_comment": "Override por monitor. Copia a ~/.config/dark-impulse/monitors/NOMBRE-MONITOR/config.json",
+  "_example": "Para DP-1: ~/.config/dark-impulse/monitors/DP-1/config.json",
+  "_howto": "Ejecuta 'hyprctl monitors' para ver el nombre de tus monitores",
+
+  "bar": {
+    "showCava": false,
+    "showWeather": false
+  },
+
+  "appearance": {
+    "transparency": 0.95
+  }
+}

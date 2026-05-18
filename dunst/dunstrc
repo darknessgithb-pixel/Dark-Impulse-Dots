@@ -1,0 +1,76 @@
+# ╔══════════════════════════════════════════════════════════╗
+# ║  dunstrc — Notificaciones                               ║
+# ║  Material 3 · Catppuccin Mocha                          ║
+# ╚══════════════════════════════════════════════════════════╝
+
+[global]
+    monitor = 0
+    follow = mouse
+
+    # Posición
+    origin = top-right
+    offset = 12x52
+    scale = 0
+
+    # Tamaño
+    width = (0, 380)
+    height = 200
+    gap_size = 6
+
+    # Apariencia
+    frame_width = 1
+    frame_color = "#45475a"
+    separator_color = frame
+    separator_height = 1
+
+    font = Inter 11
+    line_height = 1.4
+    markup = full
+    format = "<b>%s</b>\n%b"
+    alignment = left
+    vertical_alignment = center
+    word_wrap = yes
+    ellipsize = middle
+    show_indicators = yes
+    icon_position = left
+    min_icon_size = 32
+    max_icon_size = 48
+    icon_theme = Papirus-Dark
+
+    # Bordes redondeados
+    corner_radius = 12
+
+    # Timeouts
+    show_age_threshold = 60
+    hide_duplicate_count = false
+    sticky_history = yes
+    history_length = 20
+
+    # Comportamiento
+    mouse_left_click = close_current
+    mouse_middle_click = do_action, close_current
+    mouse_right_click = close_all
+
+    # Blur
+    layer = top
+
+[urgency_low]
+    background = "#1e1e2ecc"
+    foreground = "#cdd6f4"
+    frame_color = "#45475a"
+    timeout = 4
+    default_icon = dialog-information
+
+[urgency_normal]
+    background = "#1e1e2ecc"
+    foreground = "#cdd6f4"
+    frame_color = "#89b4fa"
+    timeout = 6
+    default_icon = dialog-information
+
+[urgency_critical]
+    background = "#1e1e2ecc"
+    foreground = "#f38ba8"
+    frame_color = "#f38ba8"
+    timeout = 0
+    default_icon = dialog-error
